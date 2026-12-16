@@ -54,10 +54,7 @@ $$
 * **Flow Balance:** Every vehicle entering a customer node must also leave it.
 
 $$
-\sum_{i \in V, i \neq j} x_{i,j,k}
-=
-\sum_{i \in V, i \neq j} x_{j,i,k}
-\quad \forall j \in C,\ \forall k \in K
+\sum_{i \in V, i \neq j} x_{i,j,k} = \sum_{i \in V, i \neq j} x_{j,i,k} \quad \forall j \in C,\ \forall k \in K
 $$
 
 * **Fleet Utilization:** Each vehicle must depart from and return to the central depot exactly once.
