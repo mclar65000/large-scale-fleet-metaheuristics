@@ -4,7 +4,8 @@ An Operations Research tool designed to solve the **Capacitated Vehicle Routing 
 
 This project expands the [Austin CVRP Optimizer](https://github.com/mclar65000/austin-cvrp-optimizer) by transitioning from Mixed-Integer Linear Programming (MILP) to metaheuristic usage, tackling the computational scalability limitations encountered in larger routing instances.
 
-<img width="803" height="983" alt="METAScreenshot" src="https://github.com/user-attachments/assets/08f19761-33f1-4e27-bbdd-ac17df877c98" />
+<img width="500" height="500" alt="METAScreenshot" src="https://github.com/user-attachments/assets/539e8461-94cc-45fe-9855-f0e55f64ee77" />
+
 
 ## Key Features
 * **Real Street Network Routing:** Retrieves driving paths using **OSMnx** and **OpenStreetMap** for Austin, TX.
